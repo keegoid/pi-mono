@@ -17,6 +17,15 @@
 - Do not preserve backward compatibility unless the user explicitly asks for it
 - Never hardcode key checks with, eg. `matchesKey(keyData, "ctrl+x")`. All keybindings must be configurable. Add default to matching object (`DEFAULT_EDITOR_KEYBINDINGS` or `DEFAULT_APP_KEYBINDINGS`)
 
+## Agent PR Flow
+
+In Keegoid-run environments, agent-authored branch, commit, PR, review,
+and sync work is routed through `~/keegoid/ops/bin/agent-pr-flow`; see
+`~/keegoid/org/playbooks/agent_pr_flow.md`. If that operator tree is
+unavailable, pause and ask the repo owner for the Keegoid PR-flow
+equivalent before using raw git or GitHub commands for agent-authored
+PR work.
+
 ## Commands
 
 - After code changes (not documentation changes): `npm run check` (get full output, no tail). Fix all errors, warnings, and infos before committing.
